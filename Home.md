@@ -1,1 +1,1 @@
-Welcome to the Student-Grade-Manager wiki!
+Welcome to the SGM wiki!
